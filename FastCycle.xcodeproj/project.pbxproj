@@ -6,6 +6,34 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		009B5D742FB5ECA50063F454 /* FastCycleUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009B5D712FB5ECA50063F454 /* FastCycleUITests.swift */; };
+		009B5D752FB5ECA50063F454 /* FastCycleUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009B5D722FB5ECA50063F454 /* FastCycleUITestsLaunchTests.swift */; };
+		009B5D8C2FB5ECA50063F454 /* FastCycleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009B5D8A2FB5ECA50063F454 /* FastCycleTests.swift */; };
+		009B5DBD2FB5ED1D0063F454 /* ColorExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009B5DB42FB5ED1D0063F454 /* ColorExtensions.swift */; };
+		009B5DBE2FB5ED1D0063F454 /* CompositionalLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009B5DB52FB5ED1D0063F454 /* CompositionalLayout.swift */; };
+		009B5DBF2FB5ED1D0063F454 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009B5DB62FB5ED1D0063F454 /* Constants.swift */; };
+		009B5DC02FB5ED1D0063F454 /* CustomBorderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009B5DB72FB5ED1D0063F454 /* CustomBorderView.swift */; };
+		009B5DC12FB5ED1D0063F454 /* DesignableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009B5DB82FB5ED1D0063F454 /* DesignableView.swift */; };
+		009B5DC22FB5ED1D0063F454 /* DiagonalDashedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009B5DB92FB5ED1D0063F454 /* DiagonalDashedView.swift */; };
+		009B5DC32FB5ED1D0063F454 /* FadedImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009B5DBA2FB5ED1D0063F454 /* FadedImage.swift */; };
+		009B5DC42FB5ED1D0063F454 /* TouchPassView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009B5DBB2FB5ED1D0063F454 /* TouchPassView.swift */; };
+		009B5DC82FB5ED1D0063F454 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009B5DC52FB5ED1D0063F454 /* AppDelegate.swift */; };
+		009B5DC92FB5ED1D0063F454 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009B5DC62FB5ED1D0063F454 /* SceneDelegate.swift */; };
+		009B5DD22FB5ED1D0063F454 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 009B5DCA2FB5ED1D0063F454 /* Assets.xcassets */; };
+		009B5DD32FB5ED1D0063F454 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 009B5DCD2FB5ED1D0063F454 /* LaunchScreen.storyboard */; };
+		009B5DD42FB5ED1D0063F454 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 009B5DCF2FB5ED1D0063F454 /* Main.storyboard */; };
+		009B5DF42FB5EDB20063F454 /* HomeVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009B5DEB2FB5EDB20063F454 /* HomeVC.swift */; };
+		009B5DF52FB5EDB20063F454 /* Home+TableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009B5DEC2FB5EDB20063F454 /* Home+TableView.swift */; };
+		009B5E062FB5EDF50063F454 /* CycleRowTVuCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009B5E042FB5EDF50063F454 /* CycleRowTVuCell.swift */; };
+		009B5E072FB5EDF50063F454 /* CycleRowTVuCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 009B5E052FB5EDF50063F454 /* CycleRowTVuCell.xib */; };
+		009B5E0A2FB5EFAB0063F454 /* CycleImageCVuCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009B5E082FB5EFAB0063F454 /* CycleImageCVuCell.swift */; };
+		009B5E0B2FB5EFAB0063F454 /* CycleImageCVuCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 009B5E092FB5EFAB0063F454 /* CycleImageCVuCell.xib */; };
+		009B5E0E2FB5F0080063F454 /* CycleInfoCVuCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009B5E0C2FB5F0080063F454 /* CycleInfoCVuCell.swift */; };
+		009B5E0F2FB5F0080063F454 /* CycleInfoCVuCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 009B5E0D2FB5F0080063F454 /* CycleInfoCVuCell.xib */; };
+		00DFE6832FD019AA0024D939 /* FastCycle.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 00DFE6802FD019AA0024D939 /* FastCycle.xcdatamodeld */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		009B5D542FB5EC840063F454 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,38 +55,33 @@
 		009B5D3A2FB5EC820063F454 /* FastCycle.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FastCycle.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		009B5D532FB5EC840063F454 /* FastCycleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FastCycleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		009B5D5D2FB5EC840063F454 /* FastCycleUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FastCycleUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		009B5D712FB5ECA50063F454 /* FastCycleUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastCycleUITests.swift; sourceTree = "<group>"; };
+		009B5D722FB5ECA50063F454 /* FastCycleUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastCycleUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		009B5D792FB5ECA50063F454 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		009B5D8A2FB5ECA50063F454 /* FastCycleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastCycleTests.swift; sourceTree = "<group>"; };
+		009B5DB42FB5ED1D0063F454 /* ColorExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorExtensions.swift; sourceTree = "<group>"; };
+		009B5DB52FB5ED1D0063F454 /* CompositionalLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionalLayout.swift; sourceTree = "<group>"; };
+		009B5DB62FB5ED1D0063F454 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		009B5DB72FB5ED1D0063F454 /* CustomBorderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomBorderView.swift; sourceTree = "<group>"; };
+		009B5DB82FB5ED1D0063F454 /* DesignableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignableView.swift; sourceTree = "<group>"; };
+		009B5DB92FB5ED1D0063F454 /* DiagonalDashedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagonalDashedView.swift; sourceTree = "<group>"; };
+		009B5DBA2FB5ED1D0063F454 /* FadedImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FadedImage.swift; sourceTree = "<group>"; };
+		009B5DBB2FB5ED1D0063F454 /* TouchPassView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TouchPassView.swift; sourceTree = "<group>"; };
+		009B5DC52FB5ED1D0063F454 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		009B5DC62FB5ED1D0063F454 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		009B5DCA2FB5ED1D0063F454 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		009B5DCC2FB5ED1D0063F454 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		009B5DCE2FB5ED1D0063F454 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		009B5DEB2FB5EDB20063F454 /* HomeVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeVC.swift; sourceTree = "<group>"; };
+		009B5DEC2FB5EDB20063F454 /* Home+TableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Home+TableView.swift"; sourceTree = "<group>"; };
+		009B5E042FB5EDF50063F454 /* CycleRowTVuCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CycleRowTVuCell.swift; sourceTree = "<group>"; };
+		009B5E052FB5EDF50063F454 /* CycleRowTVuCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CycleRowTVuCell.xib; sourceTree = "<group>"; };
+		009B5E082FB5EFAB0063F454 /* CycleImageCVuCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CycleImageCVuCell.swift; sourceTree = "<group>"; };
+		009B5E092FB5EFAB0063F454 /* CycleImageCVuCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CycleImageCVuCell.xib; sourceTree = "<group>"; };
+		009B5E0C2FB5F0080063F454 /* CycleInfoCVuCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CycleInfoCVuCell.swift; sourceTree = "<group>"; };
+		009B5E0D2FB5F0080063F454 /* CycleInfoCVuCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CycleInfoCVuCell.xib; sourceTree = "<group>"; };
+		00DFE6822FD019AA0024D939 /* FastCycle.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = FastCycle.xcdatamodel; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		009B5D652FB5EC840063F454 /* Exceptions for "FastCycle" folder in "FastCycle" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 009B5D392FB5EC820063F454 /* FastCycle */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		009B5D3C2FB5EC820063F454 /* FastCycle */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				009B5D652FB5EC840063F454 /* Exceptions for "FastCycle" folder in "FastCycle" target */,
-			);
-			path = FastCycle;
-			sourceTree = "<group>";
-		};
-		009B5D562FB5EC840063F454 /* FastCycleTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = FastCycleTests;
-			sourceTree = "<group>";
-		};
-		009B5D602FB5EC840063F454 /* FastCycleUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = FastCycleUITests;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		009B5D372FB5EC820063F454 /* Frameworks */ = {
@@ -88,9 +111,9 @@
 		009B5D312FB5EC820063F454 = {
 			isa = PBXGroup;
 			children = (
-				009B5D3C2FB5EC820063F454 /* FastCycle */,
-				009B5D562FB5EC840063F454 /* FastCycleTests */,
-				009B5D602FB5EC840063F454 /* FastCycleUITests */,
+				009B5D802FB5ECA50063F454 /* FastCycle */,
+				009B5D8B2FB5ECA50063F454 /* FastCycleTests */,
+				009B5D732FB5ECA50063F454 /* FastCycleUITests */,
 				009B5D3B2FB5EC820063F454 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -103,6 +126,141 @@
 				009B5D5D2FB5EC840063F454 /* FastCycleUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		009B5D732FB5ECA50063F454 /* FastCycleUITests */ = {
+			isa = PBXGroup;
+			children = (
+				009B5D712FB5ECA50063F454 /* FastCycleUITests.swift */,
+				009B5D722FB5ECA50063F454 /* FastCycleUITestsLaunchTests.swift */,
+			);
+			path = FastCycleUITests;
+			sourceTree = "<group>";
+		};
+		009B5D802FB5ECA50063F454 /* FastCycle */ = {
+			isa = PBXGroup;
+			children = (
+				009B5DC72FB5ED1D0063F454 /* App Delegates */,
+				009B5DBC2FB5ED1D0063F454 /* Globals */,
+				00DFE6812FD019AA0024D939 /* Model */,
+				009B5DD12FB5ED1D0063F454 /* Views */,
+				009B5DD52FB5ED1D0063F454 /* Controllers */,
+				009B5D792FB5ECA50063F454 /* Info.plist */,
+			);
+			path = FastCycle;
+			sourceTree = "<group>";
+		};
+		009B5D8B2FB5ECA50063F454 /* FastCycleTests */ = {
+			isa = PBXGroup;
+			children = (
+				009B5D8A2FB5ECA50063F454 /* FastCycleTests.swift */,
+			);
+			path = FastCycleTests;
+			sourceTree = "<group>";
+		};
+		009B5DBC2FB5ED1D0063F454 /* Globals */ = {
+			isa = PBXGroup;
+			children = (
+				009B5DB42FB5ED1D0063F454 /* ColorExtensions.swift */,
+				009B5DB52FB5ED1D0063F454 /* CompositionalLayout.swift */,
+				009B5DB62FB5ED1D0063F454 /* Constants.swift */,
+				009B5DB72FB5ED1D0063F454 /* CustomBorderView.swift */,
+				009B5DB82FB5ED1D0063F454 /* DesignableView.swift */,
+				009B5DB92FB5ED1D0063F454 /* DiagonalDashedView.swift */,
+				009B5DBA2FB5ED1D0063F454 /* FadedImage.swift */,
+				009B5DBB2FB5ED1D0063F454 /* TouchPassView.swift */,
+			);
+			path = Globals;
+			sourceTree = "<group>";
+		};
+		009B5DC72FB5ED1D0063F454 /* App Delegates */ = {
+			isa = PBXGroup;
+			children = (
+				009B5DC52FB5ED1D0063F454 /* AppDelegate.swift */,
+				009B5DC62FB5ED1D0063F454 /* SceneDelegate.swift */,
+			);
+			path = "App Delegates";
+			sourceTree = "<group>";
+		};
+		009B5DCB2FB5ED1D0063F454 /* Assets */ = {
+			isa = PBXGroup;
+			children = (
+				009B5DCA2FB5ED1D0063F454 /* Assets.xcassets */,
+			);
+			path = Assets;
+			sourceTree = "<group>";
+		};
+		009B5DD02FB5ED1D0063F454 /* Storyboard */ = {
+			isa = PBXGroup;
+			children = (
+				009B5DCD2FB5ED1D0063F454 /* LaunchScreen.storyboard */,
+				009B5DCF2FB5ED1D0063F454 /* Main.storyboard */,
+			);
+			path = Storyboard;
+			sourceTree = "<group>";
+		};
+		009B5DD12FB5ED1D0063F454 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				009B5DCB2FB5ED1D0063F454 /* Assets */,
+				009B5DD02FB5ED1D0063F454 /* Storyboard */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		009B5DD52FB5ED1D0063F454 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				009B5DEE2FB5EDB20063F454 /* Home */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		009B5DDE2FB5EDB20063F454 /* Collection Cells */ = {
+			isa = PBXGroup;
+			children = (
+				009B5E082FB5EFAB0063F454 /* CycleImageCVuCell.swift */,
+				009B5E092FB5EFAB0063F454 /* CycleImageCVuCell.xib */,
+				009B5E0C2FB5F0080063F454 /* CycleInfoCVuCell.swift */,
+				009B5E0D2FB5F0080063F454 /* CycleInfoCVuCell.xib */,
+			);
+			path = "Collection Cells";
+			sourceTree = "<group>";
+		};
+		009B5DE92FB5EDB20063F454 /* Table Cells */ = {
+			isa = PBXGroup;
+			children = (
+				009B5E042FB5EDF50063F454 /* CycleRowTVuCell.swift */,
+				009B5E052FB5EDF50063F454 /* CycleRowTVuCell.xib */,
+			);
+			path = "Table Cells";
+			sourceTree = "<group>";
+		};
+		009B5DEA2FB5EDB20063F454 /* Cells */ = {
+			isa = PBXGroup;
+			children = (
+				009B5DDE2FB5EDB20063F454 /* Collection Cells */,
+				009B5DE92FB5EDB20063F454 /* Table Cells */,
+			);
+			path = Cells;
+			sourceTree = "<group>";
+		};
+		009B5DEE2FB5EDB20063F454 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				009B5DEA2FB5EDB20063F454 /* Cells */,
+				009B5DEB2FB5EDB20063F454 /* HomeVC.swift */,
+				009B5DEC2FB5EDB20063F454 /* Home+TableView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		00DFE6812FD019AA0024D939 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				00DFE6802FD019AA0024D939 /* FastCycle.xcdatamodeld */,
+			);
+			path = Model;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -119,9 +277,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				009B5D3C2FB5EC820063F454 /* FastCycle */,
 			);
 			name = FastCycle;
 			packageProductDependencies = (
@@ -143,9 +298,6 @@
 			dependencies = (
 				009B5D552FB5EC840063F454 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				009B5D562FB5EC840063F454 /* FastCycleTests */,
-			);
 			name = FastCycleTests;
 			packageProductDependencies = (
 			);
@@ -165,9 +317,6 @@
 			);
 			dependencies = (
 				009B5D5F2FB5EC840063F454 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				009B5D602FB5EC840063F454 /* FastCycleUITests */,
 			);
 			name = FastCycleUITests;
 			packageProductDependencies = (
@@ -225,6 +374,12 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				009B5DD22FB5ED1D0063F454 /* Assets.xcassets in Resources */,
+				009B5DD32FB5ED1D0063F454 /* LaunchScreen.storyboard in Resources */,
+				009B5E0B2FB5EFAB0063F454 /* CycleImageCVuCell.xib in Resources */,
+				009B5E0F2FB5F0080063F454 /* CycleInfoCVuCell.xib in Resources */,
+				009B5E072FB5EDF50063F454 /* CycleRowTVuCell.xib in Resources */,
+				009B5DD42FB5ED1D0063F454 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -249,6 +404,22 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				009B5DBD2FB5ED1D0063F454 /* ColorExtensions.swift in Sources */,
+				009B5DBE2FB5ED1D0063F454 /* CompositionalLayout.swift in Sources */,
+				009B5DBF2FB5ED1D0063F454 /* Constants.swift in Sources */,
+				009B5E0A2FB5EFAB0063F454 /* CycleImageCVuCell.swift in Sources */,
+				009B5DC02FB5ED1D0063F454 /* CustomBorderView.swift in Sources */,
+				009B5DC12FB5ED1D0063F454 /* DesignableView.swift in Sources */,
+				009B5DC22FB5ED1D0063F454 /* DiagonalDashedView.swift in Sources */,
+				009B5DC32FB5ED1D0063F454 /* FadedImage.swift in Sources */,
+				009B5DC82FB5ED1D0063F454 /* AppDelegate.swift in Sources */,
+				009B5DC92FB5ED1D0063F454 /* SceneDelegate.swift in Sources */,
+				009B5DF42FB5EDB20063F454 /* HomeVC.swift in Sources */,
+				009B5DF52FB5EDB20063F454 /* Home+TableView.swift in Sources */,
+				00DFE6832FD019AA0024D939 /* FastCycle.xcdatamodeld in Sources */,
+				009B5E0E2FB5F0080063F454 /* CycleInfoCVuCell.swift in Sources */,
+				009B5DC42FB5ED1D0063F454 /* TouchPassView.swift in Sources */,
+				009B5E062FB5EDF50063F454 /* CycleRowTVuCell.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -256,6 +427,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				009B5D8C2FB5ECA50063F454 /* FastCycleTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -263,6 +435,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				009B5D742FB5ECA50063F454 /* FastCycleUITests.swift in Sources */,
+				009B5D752FB5ECA50063F454 /* FastCycleUITestsLaunchTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -281,6 +455,25 @@
 		};
 /* End PBXTargetDependency section */
 
+/* Begin PBXVariantGroup section */
+		009B5DCD2FB5ED1D0063F454 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				009B5DCC2FB5ED1D0063F454 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		009B5DCF2FB5ED1D0063F454 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				009B5DCE2FB5ED1D0063F454 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		009B5D672FB5EC840063F454 /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -291,11 +484,12 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = FastCycle/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Fast Cycle";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -303,6 +497,10 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.Drudotstech.FastCycle;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -318,11 +516,12 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = FastCycle/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Fast Cycle";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -330,6 +529,10 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.Drudotstech.FastCycle;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -563,6 +766,19 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		00DFE6802FD019AA0024D939 /* FastCycle.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				00DFE6822FD019AA0024D939 /* FastCycle.xcdatamodel */,
+			);
+			currentVersion = 00DFE6822FD019AA0024D939 /* FastCycle.xcdatamodel */;
+			path = FastCycle.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
 	};
 	rootObject = 009B5D322FB5EC820063F454 /* Project object */;
 }

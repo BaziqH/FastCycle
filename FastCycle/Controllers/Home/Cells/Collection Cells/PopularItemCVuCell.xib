@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="PopularItemCVuCell" id="gTV-IL-0wX" customClass="PopularItemCVuCell" customModule="Burger_O_Clock" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="172" height="170"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="172" height="170"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="NoR-fv-PBx" customClass="DesignableView" customModule="Burger_O_Clock" customModuleProvider="target">
+                        <rect key="frame" x="0.0" y="0.0" width="172" height="170"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="img_sharebox" translatesAutoresizingMaskIntoConstraints="NO" id="h3k-I1-6JG" customClass="FadedImageView" customModule="Burger_O_Clock" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="0.0" width="172" height="170"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="boolean" keyPath="fadeTop" value="YES"/>
+                                    <userDefinedRuntimeAttribute type="boolean" keyPath="fadeBottom" value="NO"/>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="fadePercentage">
+                                        <real key="value" value="50"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="fadeLength">
+                                        <real key="value" value="100"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="boolean" keyPath="useColoredOverlay" value="YES"/>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="overlayColor">
+                                        <color key="value" white="0.0" alpha="0.70219502227985309" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Share The Goodness" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="g3C-tw-p9S">
+                                <rect key="frame" x="10" y="9.9999999999999982" width="162" height="28.333333333333329"/>
+                                <fontDescription key="fontDescription" name="MuktaMahee-Bold" family="Mukta Mahee" pointSize="17"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="h3k-I1-6JG" firstAttribute="top" secondItem="NoR-fv-PBx" secondAttribute="top" id="3eC-50-jG7"/>
+                            <constraint firstItem="g3C-tw-p9S" firstAttribute="top" secondItem="NoR-fv-PBx" secondAttribute="top" constant="10" id="8q2-S3-A8G"/>
+                            <constraint firstAttribute="height" constant="170" id="QqK-06-S8B"/>
+                            <constraint firstItem="h3k-I1-6JG" firstAttribute="leading" secondItem="NoR-fv-PBx" secondAttribute="leading" id="SzN-S9-25d"/>
+                            <constraint firstAttribute="bottom" secondItem="h3k-I1-6JG" secondAttribute="bottom" id="n5i-FV-pWM"/>
+                            <constraint firstAttribute="trailing" secondItem="h3k-I1-6JG" secondAttribute="trailing" id="nLW-Pb-iBp"/>
+                            <constraint firstItem="g3C-tw-p9S" firstAttribute="leading" secondItem="NoR-fv-PBx" secondAttribute="leading" constant="10" id="pT5-yU-FsG"/>
+                            <constraint firstAttribute="trailing" secondItem="g3C-tw-p9S" secondAttribute="trailing" id="s9o-ef-Dl9"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="AllCorner">
+                                <real key="value" value="12"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="NoR-fv-PBx" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="6gg-tO-rNO"/>
+                <constraint firstAttribute="bottom" secondItem="NoR-fv-PBx" secondAttribute="bottom" id="lku-UN-lbu"/>
+                <constraint firstItem="NoR-fv-PBx" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="njP-tq-nfH"/>
+                <constraint firstAttribute="trailing" secondItem="NoR-fv-PBx" secondAttribute="trailing" id="olB-d2-REr"/>
+            </constraints>
+            <size key="customSize" width="172" height="170"/>
+            <point key="canvasLocation" x="195.41984732824426" y="30.985915492957748"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="img_sharebox" width="384" height="384"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
